@@ -1,6 +1,6 @@
 Welcome to the Techmino-Challenges wiki!
 
-To get started, go to the [Installation Instructions page](https://github.com/Techmino-Challenges/Techmino-Challenges/wiki/Installation-Instructions).
+If you want to install the game, go to the [Installation Instructions page](https://github.com/Techmino-Challenges/Techmino-Challenges/wiki/Installation-Instructions).
 
 The goal in challenges is to get as many grade points as you can.
 | Challenge   | Description   | Details                                                  |
